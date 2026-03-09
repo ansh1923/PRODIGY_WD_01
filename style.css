@@ -1,0 +1,52 @@
+body{
+margin:0;
+font-family:Arial;
+background-color:lightblue;
+}
+
+#navbar{
+position:fixed;
+top:0;
+width:100%;
+background:linear-gradient(to right, red, violet);
+}
+
+#navbar ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+}
+
+#navbar li{
+padding:15px 25px;
+}
+
+#navbar a{
+text-decoration:none;
+color:white;
+font-size:18px;
+font-weight:bold;
+}
+
+#navbar li:hover{
+background-color:blue;
+}
+
+#navbar.scrolled{
+background:linear-gradient(to right, green, yellow);
+}
+.content{
+margin-top:80px;
+padding:20px;
+text-align:center;
+}
+
+.content h1{
+color:red;
+}
+
+.space{
+height:2000px;
+}
